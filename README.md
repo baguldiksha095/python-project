@@ -1,5 +1,8 @@
-# python-project #PR.4 Functional Treat.py
+# python-project
 
+## PR.4 Functional Treat.py
+
+```python
 def factorial(n):
     if n <= 1:
         return 1
@@ -24,7 +27,7 @@ def display_summary(data):
 
     total, average, minimum, maximum = dataset_statistics(data)
 
-    print("\nData Summary:")
+    print("\\nData Summary:")
     print("Total elements:", len(data))
     print("Minimum value:", minimum)
     print("Maximum value:", maximum)
@@ -62,7 +65,7 @@ def sort_data(data):
         print("Please input data first!")
         return
 
-    print("\n1. Ascending Order")
+    print("\\n1. Ascending Order")
     print("2. Descending Order")
 
     choice = input("Enter your choice: ")
@@ -84,11 +87,12 @@ def display_statistics(data):
 
     total, average, minimum, maximum = dataset_statistics(data)
 
-    print("\nDataset Statistics:")
+    print("\\nDataset Statistics:")
     print("Minimum value:", minimum)
     print("Maximum value:", maximum)
     print("Sum of all values:", total)
     print("Average value:", average)
+
 
 data = []
 
@@ -96,7 +100,7 @@ print("Welcome to the Data Analyzer and Transformer Program!")
 
 while True:
 
-    print("\nMain Menu:")
+    print("\\nMain Menu:")
     print("1. Input Data (1D Array)")
     print("2. Display Data Summary (Built-in Functions)")
     print("3. Calculate Factorial (Recursion)")
@@ -106,7 +110,7 @@ while True:
     print("7. Exit Program")
 
     try:
-        choice = int(input("\nPlease enter your choice: "))
+        choice = int(input("\\nPlease enter your choice: "))
 
         if choice == 1:
             try:
@@ -143,3 +147,4 @@ while True:
 
     except ValueError:
         print("Invalid input! Please enter a numeric choice.")
+```
