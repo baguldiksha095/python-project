@@ -1,4 +1,4 @@
-class Person:
+'''class Person:
 
     def __init__(self, name, age):
         self.name = name
@@ -79,7 +79,93 @@ b1 = Book()
 
 b1.set_details("Python Programming", "John Smith")
 
-b1.get_details()
+b1.get_details()'''
+
+
+#task-5
+class Account:
+
+    # Constructor
+    def __init__(self, balance):
+        self.__balance = balance
+
+    # Method to deposit money
+    def deposit(self, amount):
+        if amount > 0:
+            self.__balance += amount
+            print("Amount deposited successfully!")
+        else:
+            print("Invalid deposit amount!")
+
+    # Method to withdraw money
+    def withdraw(self, amount):
+        if amount <= 0:
+            print("Invalid withdrawal amount!")
+        elif amount <= self.__balance:
+            self.__balance -= amount
+            print("Amount withdrawn successfully!")
+        else:
+            print("Insufficient balance!")
+
+    # Method to display balance
+    def display_balance(self):
+        print("Current Balance:", self.__balance)
+
+
+# Creating an object
+acc1 = Account(5000)
+
+# Display initial balance
+acc1.display_balance()
+
+# Deposit money
+acc1.deposit(2000)
+
+# Withdraw money
+acc1.withdraw(1500)
+
+# Display updated balance
+acc1.display_balance()
+
+
+#task-6
+class Person:
+
+    # Constructor
+    def __init__(self, age):
+        self.__age = 0
+        self.set_age(age)
+
+    # Setter method
+    def set_age(self, age):
+        if age > 0:
+            self.__age = age
+            print("Age updated successfully!")
+        else:
+            print("Invalid age! Age must be greater than 0.")
+
+    # Getter method
+    def get_age(self):
+        return self.__age
+
+
+# Creating object
+p1 = Person(25)
+
+# Getting age
+print("Person Age:", p1.get_age())
+
+# Updating age
+p1.set_age(30)
+
+# Getting updated age
+print("Updated Age:", p1.get_age())
+
+# Trying invalid age
+p1.set_age(-5)
+
+# Display final age
+print("Final Age:", p1.get_age())
 
 
 
