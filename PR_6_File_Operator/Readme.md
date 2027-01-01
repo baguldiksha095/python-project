@@ -13,7 +13,6 @@ This project demonstrates Object-Oriented Programming (OOP),
 file handling, exception handling, date and time management,
 and Python's match-case statement.
 
-
 ## Features
 
 ### 1. Add a New Journal Entry
